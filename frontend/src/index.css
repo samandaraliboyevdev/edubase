@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#02060f] text-slate-100 antialiased selection:bg-sky-500/30 selection:text-sky-200;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  input,
+  select,
+  textarea,
+  button {
+    @apply transition-all duration-200 ease-out;
+  }
+
+  input:focus,
+  input:focus-visible,
+  textarea:focus,
+  textarea:focus-visible,
+  select:focus,
+  select:focus-visible,
+  button:focus,
+  button:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050c1b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #172e54;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #23457d;
+}
